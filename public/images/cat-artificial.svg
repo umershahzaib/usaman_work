@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Artificial fashion jewellery collection">
+  <defs>
+    <radialGradient id="abg" cx="50%" cy="32%" r="82%">
+      <stop offset="0" stop-color="#12302a"/>
+      <stop offset="0.55" stop-color="#0f1b18"/>
+      <stop offset="1" stop-color="#080a09"/>
+    </radialGradient>
+    <linearGradient id="agold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e8c4"/>
+      <stop offset="0.5" stop-color="#c9a86a"/>
+      <stop offset="1" stop-color="#8d6c30"/>
+    </linearGradient>
+    <linearGradient id="aemerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fd6a8"/>
+      <stop offset="1" stop-color="#17614a"/>
+    </linearGradient>
+    <radialGradient id="aglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7fe0b8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7fe0b8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ablur"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#abg)"/>
+  <circle cx="400" cy="430" r="330" fill="url(#aglow)"/>
+
+  <ellipse cx="400" cy="830" rx="210" ry="26" fill="#000" opacity="0.5" filter="url(#ablur)"/>
+
+  <g transform="translate(290 400)" stroke="url(#agold)" fill="none">
+    <circle cx="0" cy="-90" r="30" stroke-width="6"/>
+    <path d="M0 -60v70" stroke-width="5"/>
+    <path d="M-70 10h140" stroke-width="5"/>
+    <path d="M-70 10l-30 90M70 10l30 90" stroke-width="4"/>
+    <path d="M-100 100l30 40-30 46-30-46z" fill="url(#aemerald)" stroke-width="4"/>
+    <path d="M100 100l30 40-30 46-30-46z" fill="url(#aemerald)" stroke-width="4"/>
+    <circle cx="0" cy="10" r="22" fill="url(#aemerald)" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(520 430)" stroke="url(#agold)" fill="none">
+    <circle cx="0" cy="-110" r="26" stroke-width="5"/>
+    <path d="M0 -84v60" stroke-width="4"/>
+    <circle cx="0" cy="20" r="70" stroke-width="8"/>
+    <circle cx="0" cy="20" r="46" stroke-width="3" stroke-opacity="0.7"/>
+    <path d="M0 90v44" stroke-width="4"/>
+    <circle cx="0" cy="150" r="20" fill="url(#aemerald)" stroke-width="4"/>
+  </g>
+
+  <g fill="#f4e6c2" opacity="0.75">
+    <path d="M180 200l4 14 14 4-14 4-4 14-4-14-14-4 14-4z"/>
+    <path d="M620 200l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
+    <circle cx="200" cy="660" r="2.5"/>
+    <circle cx="630" cy="700" r="2"/>
+  </g>
+</svg>

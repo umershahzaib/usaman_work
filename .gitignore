@@ -1,0 +1,8 @@
+node_modules
+.next
+.opencode
+out
+.env*.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts

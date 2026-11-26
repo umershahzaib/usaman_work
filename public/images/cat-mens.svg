@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Men's fine jewellery collection">
+  <defs>
+    <radialGradient id="mbg" cx="50%" cy="34%" r="82%">
+      <stop offset="0" stop-color="#2a2a2c"/>
+      <stop offset="0.55" stop-color="#141416"/>
+      <stop offset="1" stop-color="#08090a"/>
+    </radialGradient>
+    <linearGradient id="msilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f5f7"/>
+      <stop offset="0.4" stop-color="#aeb6bc"/>
+      <stop offset="0.7" stop-color="#656d73"/>
+      <stop offset="1" stop-color="#d8dee2"/>
+    </linearGradient>
+    <linearGradient id="mgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e6c2"/>
+      <stop offset="0.5" stop-color="#c9a86a"/>
+      <stop offset="1" stop-color="#87672d"/>
+    </linearGradient>
+    <radialGradient id="mglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#cdd6dc" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#cdd6dc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="mblur"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#mbg)"/>
+  <circle cx="400" cy="440" r="330" fill="url(#mglow)"/>
+
+  <ellipse cx="400" cy="830" rx="220" ry="26" fill="#000" opacity="0.55" filter="url(#mblur)"/>
+
+  <!-- curb chain -->
+  <g transform="translate(400 420)" fill="none" stroke="url(#msilver)">
+    <path d="M-230 -120C-160-60-60-30 0-30s160-30 230-90" stroke-width="4" stroke-opacity="0.5"/>
+    <g stroke-width="16" stroke-linecap="round">
+      <path d="M-230 -60C-180 20-90 60 0 60s180-40 230-120"/>
+    </g>
+    <g stroke-width="6" stroke="#fff" stroke-opacity="0.25" stroke-linecap="round">
+      <path d="M-230 -60C-180 20-90 60 0 60s180-40 230-120"/>
+    </g>
+    <g fill="url(#msilver)" stroke="none">
+      <circle cx="-215" cy="-45" r="7"/>
+      <circle cx="215" cy="-105" r="7"/>
+    </g>
+  </g>
+
+  <!-- signet ring -->
+  <g transform="translate(290 610)">
+    <ellipse cx="0" cy="60" rx="90" ry="105" fill="none" stroke="url(#mgold)" stroke-width="22"/>
+    <ellipse cx="0" cy="60" rx="90" ry="105" fill="none" stroke="#fff6dd" stroke-opacity="0.35" stroke-width="4"/>
+    <rect x="-52" y="-78" width="104" height="72" rx="16" fill="url(#mgold)" stroke="#3a2a10" stroke-opacity="0.4" stroke-width="2"/>
+    <rect x="-38" y="-64" width="76" height="44" rx="10" fill="none" stroke="#6e5323" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- cufflink -->
+  <g transform="translate(530 650)">
+    <rect x="-64" y="-64" width="128" height="128" rx="20" fill="url(#msilver)" stroke="#fff" stroke-opacity="0.4" stroke-width="2"/>
+    <rect x="-40" y="-40" width="80" height="80" rx="12" fill="none" stroke="#4d555a" stroke-opacity="0.6" stroke-width="3"/>
+    <circle cx="0" cy="0" r="16" fill="url(#mgold)"/>
+  </g>
+
+  <g fill="#eef3f6" opacity="0.7">
+    <path d="M180 220l4 14 14 4-14 4-4 14-4-14-14-4 14-4z"/>
+    <path d="M630 230l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
+    <circle cx="200" cy="720" r="2.5"/>
+    <circle cx="640" cy="470" r="2"/>
+  </g>
+</svg>

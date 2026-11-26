@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Bridal kundan jewellery collection">
+  <defs>
+    <radialGradient id="bbg2" cx="50%" cy="32%" r="82%">
+      <stop offset="0" stop-color="#3d1a24"/>
+      <stop offset="0.55" stop-color="#1d0e13"/>
+      <stop offset="1" stop-color="#0a0808"/>
+    </radialGradient>
+    <linearGradient id="bgold2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8ecc9"/>
+      <stop offset="0.45" stop-color="#c9a86a"/>
+      <stop offset="0.75" stop-color="#8c6b2f"/>
+      <stop offset="1" stop-color="#f0dfb6"/>
+    </linearGradient>
+    <linearGradient id="bruby2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c94d5f"/>
+      <stop offset="1" stop-color="#571a26"/>
+    </linearGradient>
+    <radialGradient id="bglow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e8c987" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e8c987" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bblur2"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bbg2)"/>
+  <circle cx="400" cy="420" r="340" fill="url(#bglow2)"/>
+  <path d="M130 900V420a270 270 0 0 1 540 0v480" fill="none" stroke="url(#bgold2)" stroke-opacity="0.18" stroke-width="2"/>
+
+  <ellipse cx="400" cy="840" rx="220" ry="28" fill="#000" opacity="0.55" filter="url(#bblur2)"/>
+
+  <g transform="translate(400 300)" fill="none" stroke="url(#bgold2)">
+    <path d="M-230 20C-210 290-120 400 0 400s210-110 230-380" stroke-width="10"/>
+    <path d="M-185 55C-165 280-95 350 0 350s165-70 185-295" stroke-width="5" stroke-opacity="0.8"/>
+    <path d="M-135 85C-120 260-65 300 0 300s120-40 135-215" stroke-width="3" stroke-opacity="0.55"/>
+
+    <g fill="url(#bruby2)" stroke="none">
+      <circle cx="-135" cy="215" r="13"/>
+      <circle cx="-68" cy="285" r="15"/>
+      <circle cx="0" cy="312" r="18"/>
+      <circle cx="68" cy="285" r="15"/>
+      <circle cx="135" cy="215" r="13"/>
+    </g>
+    <g stroke="url(#bgold2)" stroke-width="3">
+      <circle cx="-135" cy="215" r="21"/>
+      <circle cx="0" cy="312" r="27"/>
+      <circle cx="135" cy="215" r="21"/>
+    </g>
+
+    <g transform="translate(0 400)">
+      <path d="M0 0l38 44-38 70-38-70z" fill="url(#bruby2)" stroke="url(#bgold2)" stroke-width="5"/>
+      <path d="M0 0v114M-38 44h76" stroke="#f3c3cb" stroke-opacity="0.35"/>
+      <circle cx="0" cy="-10" r="11" fill="url(#bgold2)" stroke="none"/>
+    </g>
+  </g>
+
+  <g transform="translate(150 470)" fill="none" stroke="url(#bgold2)">
+    <circle cx="0" cy="0" r="54" stroke-width="6"/>
+    <circle cx="0" cy="0" r="34" stroke-width="3" stroke-opacity="0.7"/>
+    <path d="M0 54v60" stroke-width="4"/>
+    <path d="M0 114l24 40-24 38-24-38z" fill="url(#bruby2)" stroke-width="4"/>
+  </g>
+
+  <g fill="#f6e8c4" opacity="0.75">
+    <path d="M620 200l5 16 16 5-16 5-5 16-5-16-16-5 16-5z"/>
+    <path d="M650 560l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+    <circle cx="180" cy="250" r="3"/>
+    <circle cx="660" cy="760" r="2.5"/>
+  </g>
+</svg>

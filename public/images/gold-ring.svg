@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Gold ring">
+  <defs>
+    <radialGradient id="grbg" cx="50%" cy="38%" r="78%">
+      <stop offset="0" stop-color="#332a1a"/>
+      <stop offset="0.55" stop-color="#17140f"/>
+      <stop offset="1" stop-color="#090909"/>
+    </radialGradient>
+    <linearGradient id="grgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf1d4"/>
+      <stop offset="0.35" stop-color="#d6b273"/>
+      <stop offset="0.65" stop-color="#8f6e31"/>
+      <stop offset="1" stop-color="#f5e5bf"/>
+    </linearGradient>
+    <radialGradient id="grglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e8c987" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#e8c987" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grblur"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#grbg)"/>
+  <circle cx="400" cy="460" r="300" fill="url(#grglow)"/>
+  <path d="M400 120v760" stroke="#c9a86a" stroke-opacity="0.08"/>
+
+  <ellipse cx="400" cy="780" rx="210" ry="30" fill="#000" opacity="0.6" filter="url(#grblur)"/>
+
+  <g transform="translate(400 500) rotate(-18)">
+    <ellipse cx="0" cy="0" rx="150" ry="175" fill="none" stroke="url(#grgold)" stroke-width="44"/>
+    <ellipse cx="0" cy="0" rx="150" ry="175" fill="none" stroke="#fff6dd" stroke-opacity="0.5" stroke-width="6"/>
+    <ellipse cx="0" cy="0" rx="128" ry="153" fill="none" stroke="#4a3512" stroke-opacity="0.35" stroke-width="4"/>
+    <path d="M-150 0a150 175 0 0 1 300 0" fill="none" stroke="#fff" stroke-opacity="0.25" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(560 300) rotate(24)">
+    <ellipse cx="0" cy="0" rx="46" ry="54" fill="none" stroke="url(#grgold)" stroke-width="14"/>
+    <ellipse cx="0" cy="0" rx="46" ry="54" fill="none" stroke="#fff6dd" stroke-opacity="0.4" stroke-width="3"/>
+  </g>
+
+  <g fill="#f8ecd0" opacity="0.8">
+    <path d="M220 260l5 16 16 5-16 5-5 16-5-16-16-5 16-5z"/>
+    <path d="M610 620l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
+  </g>
+</svg>

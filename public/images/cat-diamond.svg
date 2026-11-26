@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Diamond jewellery collection">
+  <defs>
+    <radialGradient id="dbg" cx="50%" cy="32%" r="82%">
+      <stop offset="0" stop-color="#1b2c38"/>
+      <stop offset="0.5" stop-color="#121820"/>
+      <stop offset="1" stop-color="#08090a"/>
+    </radialGradient>
+    <linearGradient id="dgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3e5c0"/>
+      <stop offset="0.5" stop-color="#c9a86a"/>
+      <stop offset="1" stop-color="#8c6c31"/>
+    </linearGradient>
+    <linearGradient id="dgem" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#d9ebf3"/>
+      <stop offset="1" stop-color="#8bb3c6"/>
+    </linearGradient>
+    <radialGradient id="dglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#cfe9f6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#cfe9f6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dblur"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#dbg)"/>
+  <circle cx="400" cy="430" r="330" fill="url(#dglow)"/>
+  <path d="M120 890V400a280 280 0 0 1 560 0v490" fill="none" stroke="url(#dgold)" stroke-opacity="0.15" stroke-width="2"/>
+
+  <ellipse cx="400" cy="820" rx="210" ry="26" fill="#000" opacity="0.55" filter="url(#dblur)"/>
+
+  <g transform="translate(400 610)">
+    <ellipse cx="0" cy="80" rx="150" ry="170" fill="none" stroke="url(#dgold)" stroke-width="26"/>
+    <ellipse cx="0" cy="80" rx="150" ry="170" fill="none" stroke="#fff6dd" stroke-opacity="0.4" stroke-width="4"/>
+    <path d="M-92 -30l-26 -90M92 -30l26 -90" stroke="url(#dgold)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-92 -30l-26 -90M92 -30l26 -90" stroke="#fff6dd" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+
+    <g transform="translate(0 -140)">
+      <circle cx="0" cy="0" r="130" fill="url(#dglow)"/>
+      <path d="M0 -118L92 -44L64 70L-64 70L-92 -44Z" fill="url(#dgem)" stroke="#fff" stroke-opacity="0.65" stroke-width="2"/>
+      <path d="M0 -118V70M-92 -44H92M-42 -84L0 0L42 -84M-42 36L0 0L42 36M-92 -44L0 70L92 -44" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+      <path d="M0 -118L92 -44L64 70L-64 70L-92 -44Z" fill="none" stroke="url(#dgold)" stroke-width="5"/>
+      <path d="M-30 70v22M30 70v22" stroke="url(#dgold)" stroke-width="8"/>
+    </g>
+  </g>
+
+  <g fill="#eef8fd" opacity="0.85">
+    <path d="M190 210l5 17 17 5-17 5-5 17-5-17-17-5 17-5z"/>
+    <path d="M640 300l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+    <circle cx="220" cy="620" r="3"/>
+    <circle cx="610" cy="700" r="2.5"/>
+  </g>
+</svg>
